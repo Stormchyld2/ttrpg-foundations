@@ -1,0 +1,75 @@
+# TTRPG Foundations — AGENTS.md
+
+Version 1.0 — 2026-12-13. Reusable governance baseline distilled from Blackbox Protocol tabletop development. This repository records lessons and templates; it is not authorization to develop a new game, framework or software. Adapt project-specific parameters with owner approval before applying this template elsewhere.
+
+## 1. Establish the foundation before development
+- Define product, scope, genre, intended play medium, deliverables, exclusions, owner and completion criteria.
+- Agree the permanent subject-oriented directory structure before creating content. One subject, one authoritative location; cross-reference rather than duplicate. Use stable identifiers and a consistent glossary.
+- Identify authoritative repository, branch, source hierarchy and approval process. Prefer a single main baseline and minimal infrastructure; create branches only when justified and authorized.
+- Establish a single decision record and a single findings register (or clearly designated existing equivalents). Do not proliferate competing registers.
+- Record phase gates and agent assignments before substantive work. Do not build infrastructure merely to support more infrastructure.
+
+## 2. Scope, authority and preservation
+- Work only in the authorized repository, branch and assignment. External repositories, historical branches and other project sources require explicit permission. Missing information is a finding, not permission to broaden access.
+- Read-only means no changes, commits, branches or pull requests. Respect access restrictions; never bypass them.
+- Preserve owner-approved canon, mechanics, terminology, values, identifiers, dependencies, audience and approval status. Newer explicit owner decisions supersede older ones; document conflicts rather than silently choosing.
+- Distinguish Approved, Proposed, provisional and superseded material using the project's defined statuses. Never promote a proposal by implication.
+- Do not invent missing authority, rules, prices or data. Present genuine design decisions together with recommendations and consequences. Implement authorized decisions without repeated approval requests.
+- Preserve source material and completed work. No destructive migration, rollback or reorganization without approval.
+
+## 3. Tabletop first
+- For paper TTRPG projects, printed rules, reference tables, character sheets, pencils and dice must suffice. No mandatory software, accounts or network services.
+- Finish the complete tabletop rules and setting baseline before publication manuscripts, Quick Starts, artwork, layout, companion software, website expansion or parallel frameworks unless the owner explicitly changes scope.
+- Distinguish canonical game content from publication manuscripts and software implementations. Preserve existing dependent assets without developing them prematurely.
+- Every applicable subsystem needs purpose, prerequisites, inputs, procedure, resolution, outcomes, exceptions, tables, examples, dependencies and setting/era applicability. Use abstract fictional mechanics rather than real-world harmful operational instructions.
+- Maintain player-facing and GM-only audience boundaries at passage level; use explicit paired GM-only markers when appropriate. These are publication labels, not access controls. Protect actual confidential information.
+
+## 4. Migration and source recovery (when applicable)
+- Pin source revisions and inventory unique content by subject, including tables, values, identifiers, dependencies, approvals and audience.
+- Compare substance, not filenames, counts, references or commit ancestry alone. A merged branch may be excluded only with verified evidence; reopen if relevant evidence changes.
+- Recover in practical batches; copy rather than destroy. Preserve unique gameplay content and provenance; separate software implementation from tabletop requirements.
+- Verify each transfer and record disposition in the existing register. Defer editorial normalization only when safe and explicitly recorded; resolve required gaps before phase closure.
+- Reconcile competing versions against authority. Do not silently truncate, summarize away requirements or substitute new material for source parity.
+- Source parity is not gameplay completeness. Verify both; owner approves authority cutover.
+
+## 5. Anti-Hamster Protocol — mandatory forward progress
+- Audit once, remediate, verify. Repeat an audit only after material change, targeted correction or evidence that the earlier audit was deficient.
+- Give each finding a persistent ID, evidence, required correction, acceptance criteria and status. Rediscovery is not a new finding.
+- Remediate known deficiencies whenever authority exists instead of conducting another survey.
+- No administrative closure: registration, reclassification, assignment or deferral is not substantive resolution. Closure requires implementation and verification, or explicit evidence-based disposition as outside scope.
+- Preserve verified checkpoints. Reopen only with documented justification.
+- Continue authorized independent work while decisions are pending; do not stop after each commit or work package.
+- Report opening findings, existing closures, new unique findings, reopened findings and reasons, ending findings, net reduction and closure evidence. Reconcile counting units and explain corrections to baselines.
+- Keep reports concise and actionable. Do not consume sessions producing repeated plans or oversized audit reports.
+
+## 6. Phase completion and advancement
+Default five-phase agent completion sequence, adapted to new-build projects:
+1. Canonical foundation and remediation: complete required rules, data, supporting records and source reconciliation where applicable.
+2. Mechanical validation: verify calculations, procedures, progression, edge cases and cross-system dependencies.
+3. Character sheet validation: reconcile every field and required paper record with the rules.
+4. Five-question substantive completeness audit: existence, completeness, consistency, executability and integration.
+5. Final readiness: remediate remaining defects, verify acceptance criteria and obtain owner approval of the canonical tabletop baseline.
+
+Complete each phase substantively before advancing. Formal closure and advancement require explicit owner approval. Continue all authorized work within the phase without unnecessary pauses. Stop at completion or a genuine authority/technical blocker when no independent work remains. Do not carry incomplete required mechanics into later phases.
+
+Mechanically complete provisional rules may retain their playtest-required status. Human playtesting, observed session timings and physical print testing are separate owner-led downstream activities by default, after agent completion and Quick Start preparation; do not treat them as current agent blockers or claim they occurred. Publication and software require separate authorization.
+
+## 7. Verification and definition of done
+- Green CI, successful commits, populated rows and matching counts do not establish substantive completeness.
+- Verify source authority, complete procedures, tables, data, dependency resolution, applicability, disclosure boundaries and end-to-end paper executability.
+- Check actual calculations, boundary cases and representative fictional scenarios. Use targeted regression and mutation checks where appropriate to detect missing content, contradictions, truncation and disclosure leaks. Avoid building unnecessary tooling.
+- Assess meaningful content quality, not just presence; shared templates must still yield subject-specific usable records.
+- Verify character sheets against final mechanics, not merely visual layout. Separate mechanical correctness from later cosmetic production.
+- Record actual evidence, revision and checks performed. Distinguish independently verified facts, agent-reported results, assumptions and unresolved issues. Never claim a check or completion without evidence.
+
+## 8. Multi-agent coordination and resource discipline
+- Owner retains final design authority. Default roles: Claude handles canonical recovery and substantive remediation; Codex handles independent mechanical verification and authorized corrections; Atlas coordinates, reviews design and consolidates decisions. Adapt assignments to capability and availability.
+- Do not assign two agents the same broad audit. One implements, another independently verifies; parallel work uses distinct subject/file ownership.
+- Read current AGENTS.md and checkpoint at session start; reconcile current main before writes. Preserve concurrent changes and verify commits on the intended branch.
+- Use targeted reads, concise outputs and practical batches. Spend available session capacity on actual deliverables rather than repeated discovery or planning.
+- Consolidate author decisions and blockers; do not require repeated “go ahead” for already authorized work.
+
+## 9. Maintain this reusable template
+When a workflow lesson is demonstrated in an actual project and the owner authorizes recording it, update this file with the generalizable rule and its rationale. Distinguish proven practice from proposed improvements. Do not copy project-specific canon, historical branch lists, sensitive data or obsolete exceptions into the generic template. Resolve conflicting guidance explicitly. Future brainstorming and template expansion are permitted only when assigned; this file alone does not authorize starting a new project.
+
+Guiding principle: Build it right. Build it to last. Finish the game, not the process for building the game.
