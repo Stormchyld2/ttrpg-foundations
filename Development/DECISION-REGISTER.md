@@ -35,7 +35,7 @@ Implementation evidence belongs in the applicable records. Anti-Hamster compatib
 
 ## Implementation traceability
 
-These are implementation locators, not assertions of substantive verification. Acceptance evidence is linked below; owner closure remains pending. IDs remain stable when files move.
+These are implementation locators, not assertions of substantive verification. Acceptance evidence is linked below; owner accepted version 1.0 on 2026-12-13. IDs remain stable when files move.
 
 | Decision | Implementation locator | Acceptance evidence |
 |---|---|---|
@@ -48,7 +48,7 @@ These are implementation locators, not assertions of substantive verification. A
 | TF-007 | [Templates/README.md](../Templates/README.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
 | TF-008 | [Governance/AUDIT-AND-VALIDATION-PROTOCOLS.md](../Governance/AUDIT-AND-VALIDATION-PROTOCOLS.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
 | TF-009 | [AGENTS.md](../AGENTS.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
-| TF-010 | [Approved seven-stage sequence and evidence](MASTER-REGISTER.md#tf-010-approved-seven-stage-implementation-sequence) | FAT-001 correction implemented; independent targeted reverification pending |
+| TF-010 | [Approved seven-stage sequence and evidence](MASTER-REGISTER.md#tf-010-approved-seven-stage-implementation-sequence) | FAT-001 independently verified; [final acceptance](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md#independent-practical-acceptance-and-owner-closure) |
 | TF-011 | [Development/MASTER-REGISTER.md](../Development/MASTER-REGISTER.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
 | TF-012 | [Governance/PROJECT-INITIALIZATION.md](../Governance/PROJECT-INITIALIZATION.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
 | TF-013 | [Development/DEVELOPMENT-REGISTER.md](../Development/DEVELOPMENT-REGISTER.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
