@@ -26,4 +26,8 @@ Recovered from the owner-approved design sequence and confirmed for recording by
 | 4 | Development records | MR-0001, MR-0003, MR-0005; specialist record baseline 088aa5455878b658d05b8d5c27d26a8808c50771; [record index](README.md) |
 | 5 | Reusable document templates | MR-0006; sixteen templates cc397339868fff284a9d4b8a9a9ce7ea9811a082; [template index](../Templates/README.md) |
 | 6 | Validation framework | MR-0007; audit protocol 4df141e; acceptance checklist 1fea792526f1aa29fb6d2795bbac1b40785a5656; [checklist](../Validation/TEMPLATE-ACCEPTANCE-CHECKLIST.md) |
-| 7 | Final acceptance audit | MR-0008; desk acceptance 4056b06aeaa149108c7786423a0a8eb32c33bf56; independent practical test of 222c844e2ff4982297224a02d65ef7754e61d2c7 identified FAT-001; [acceptance report](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md); independent targeted reverification pending |
+| 7 | Final acceptance audit | MR-0008; desk acceptance 4056b06aeaa149108c7786423a0a8eb32c33bf56; independent practical test of 222c844e2ff4982297224a02d65ef7754e61d2c7 identified FAT-001; [acceptance report](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md); independent targeted reverification passed at 9956584f3edf44a69e1d4964a5da7f4d3d4674f5 |
+
+## MR-0010 — owner acceptance and closure
+
+2026-12-13: owner explicitly approved version 1.0. Verified baseline 9956584f3edf44a69e1d4964a5da7f4d3d4674f5. All 23 packages and ten practical tests passed; FAT-001 and earlier findings closed. [Final acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md). No further development authorized absent specific evidence or new owner assignment.
