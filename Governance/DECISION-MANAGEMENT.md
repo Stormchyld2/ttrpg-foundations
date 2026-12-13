@@ -1,0 +1,2 @@
+# Decision Management
+Record explicit owner decisions with stable IDs, rationale, scope, affected documents and implementation references. Assess impact proportionally before changes: dependencies, approvals and targeted verification. Trace requirements from approval to implementation, evidence and closure. Remove superseded active wording in the same change; retain history through Git and linked records. Master Register is chronological, not a duplicate of specialist records.
