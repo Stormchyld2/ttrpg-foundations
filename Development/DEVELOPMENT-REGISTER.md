@@ -6,3 +6,7 @@ Current checkpoint: phase, verified revision, active assignments, next authorize
 |---|---|---|---|---|---|---|
 
 Statuses: Proposed, Approved, In Development, Implemented, Verified, Closed, Blocked, Superseded, Not Applicable. These describe progress, not canonical approval. Closure requires evidence and owner acceptance.
+
+## Template maintenance checkpoint
+
+Package A implemented; Package B acceptance pending. Latest implementation reference: 6b5bb3ebaf54ecb05819473de94e982f13506316. Next authorized action: bounded acceptance review after owner instruction. GitHub template setting is not exposed by available repository metadata; verify manually. See [acceptance checklist](../Validation/TEMPLATE-ACCEPTANCE-CHECKLIST.md).
