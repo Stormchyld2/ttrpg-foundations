@@ -1,0 +1,2 @@
+# Canon Management
+Maintain the Canon and Terminology registers. Record authority, approval status, audience, applicability and dependencies. Before rewriting or moving canon, compare substantive requirements, exceptions, tables and references; preserve all approved content unless removal is authorized. Resolve contradictions against owner decisions; escalate ambiguity. Historical material has no active authority. Record source provenance and applicable permissions; third-party research is not controlled extraction.
