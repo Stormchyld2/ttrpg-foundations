@@ -1,0 +1,2 @@
+# Publication Standards
+Publication begins only after approved comprehensive tabletop validation. Freeze the approved baseline; corrections require documented reason, authorization, impact assessment and targeted verification. Reconcile manuscripts, references and character sheets against canon; check audience boundaries, accessibility, layout and rights. Record artwork, licensed material and relevant AI-generated asset provenance. Do not claim physical print or human playtesting without evidence.
