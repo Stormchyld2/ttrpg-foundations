@@ -9,6 +9,4 @@ Statuses: Proposed, Approved, In Development, Implemented, Verified, Closed, Blo
 
 ## Template maintenance checkpoint
 
-Package A implemented; Package B bounded desk verification recorded in [acceptance report](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md), revision 4056b06aeaa149108c7786423a0a8eb32c33bf56. Ten findings corrected and verified at documented review level. Next action: owner acceptance or specific evidence-based follow-up. No actual derived repository or rename test performed. GitHub template activation deferred until after acceptance.
-
-Independent practical acceptance of 222c844e2ff4982297224a02d65ef7754e61d2c7 passed nine test cases; AT-010 partial solely for FAT-001. Correction implemented at 5d1b85d6e249a9c37d00b0c66181f878d9085397. Next authorized action: independent targeted TF-010 reverification only, then owner acceptance. No prior findings reopened.
+Version 1.0 — Closed by owner approval on 2026-12-13. Verified baseline 9956584f3edf44a69e1d4964a5da7f4d3d4674f5. All 23 packages and ten practical acceptance tests passed; no open acceptance findings. [Final acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md). No active development assignments. GitHub template activation is a separate configuration step; do not claim activation without verification. Future maintenance requires specific evidence or owner authorization.
