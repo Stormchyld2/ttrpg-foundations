@@ -1,5 +1,5 @@
 # Validation
 
-Audit and playtest evidence.
-
-Follow [AGENTS.md](../AGENTS.md) and applicable governance. This placeholder is not completed game content.
+- [Template acceptance checklist](TEMPLATE-ACCEPTANCE-CHECKLIST.md)
+- [Acceptance report](TEMPLATE-ACCEPTANCE-REPORT.md)
+- [Audit protocol](../Governance/AUDIT-AND-VALIDATION-PROTOCOLS.md)
