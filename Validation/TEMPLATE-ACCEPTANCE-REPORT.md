@@ -15,3 +15,7 @@ File mobility desk case: move hypothetical Rules/Resolution.md to Rules/Core-Res
 
 ## Disposition
 Ten previously identified deficiencies corrected; no new substantive design deficiency identified in this bounded desk review. Navigation placeholder corrected. Technical verification is limited to known files, readbacks and simulated workflow; no automated exhaustive repository scan or actual rename test performed. GitHub template activation deferred by owner, not a blocker. Recommend owner acceptance of governance baseline subject to these stated verification limits; formal closure remains owner decision.
+
+## Independent practical acceptance and owner closure
+
+Codex independent practical test of 222c844e2ff4982297224a02d65ef7754e61d2c7: nine tests passed, AT-010 partial for FAT-001; six controlled defects detected, actual local rename and fresh-agent handoff passed; 357 internal links across three baselines, zero failures. Targeted reverification at 9956584f3edf44a69e1d4964a5da7f4d3d4674f5: FAT-001 verified, TF-010 and AT-010 passed, all 70 register link occurrences and cited commits resolved. Overall 10/10 tests and 23/23 packages accepted; no remaining findings. Owner explicitly approved version 1.0 and closure on 2026-12-13. Human play, physical printing and actual publication were not tested; simulated owner decisions were fixtures. Source baseline preserved. Configuration activation is separate from acceptance.
