@@ -1,0 +1,2 @@
+# Development Governance
+The owner holds final design and scope authority. All projects are independently playable paper tabletop games; software is outside scope. Authority descends from explicit owner decisions, active governance, approved canon, working material, then historical records (no active authority). Resolve conflicts before affected work; continue independent authorized work. Record decisions and implementation in the designated registers. AGENTS.md controls agent conduct, including Anti-Hamster and handoff. No phase advances without owner approval.
