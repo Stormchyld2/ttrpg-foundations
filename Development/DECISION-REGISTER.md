@@ -48,7 +48,7 @@ These are implementation locators, not assertions of substantive verification. A
 | TF-007 | [Templates/README.md](../Templates/README.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
 | TF-008 | [Governance/AUDIT-AND-VALIDATION-PROTOCOLS.md](../Governance/AUDIT-AND-VALIDATION-PROTOCOLS.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
 | TF-009 | [AGENTS.md](../AGENTS.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
-| TF-010 | [Development/MASTER-REGISTER.md](../Development/MASTER-REGISTER.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
+| TF-010 | [Approved seven-stage sequence and evidence](MASTER-REGISTER.md#tf-010-approved-seven-stage-implementation-sequence) | FAT-001 correction implemented; independent targeted reverification pending |
 | TF-011 | [Development/MASTER-REGISTER.md](../Development/MASTER-REGISTER.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
 | TF-012 | [Governance/PROJECT-INITIALIZATION.md](../Governance/PROJECT-INITIALIZATION.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
 | TF-013 | [Development/DEVELOPMENT-REGISTER.md](../Development/DEVELOPMENT-REGISTER.md) | [Bounded acceptance evidence](../Validation/TEMPLATE-ACCEPTANCE-REPORT.md) |
