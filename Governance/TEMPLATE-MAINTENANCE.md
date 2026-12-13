@@ -1,0 +1,2 @@
+# Template Maintenance
+Record template version in each derived project. Updates are deliberately adopted, never automatically imposed on existing games. Reconcile active instructions in the same change; preserve historical wording in Git. Accept the template through a finite initialization and workflow walkthrough using repository instructions alone: verify required files, links, authority, phase gates, records, no circular procedures and tabletop-only scope. Record defects once and verify corrections. Do not expand governance without demonstrated need and owner approval.
