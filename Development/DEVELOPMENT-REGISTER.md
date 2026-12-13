@@ -9,4 +9,4 @@ Statuses: Proposed, Approved, In Development, Implemented, Verified, Closed, Blo
 
 ## Template maintenance checkpoint
 
-Package A implemented; Package B acceptance pending. Latest implementation reference: 6b5bb3ebaf54ecb05819473de94e982f13506316. Next authorized action: bounded acceptance review after owner instruction. GitHub template setting is not exposed by available repository metadata; verify manually. See [acceptance checklist](../Validation/TEMPLATE-ACCEPTANCE-CHECKLIST.md).
+Package A implemented; Package B acceptance pending. Latest implementation reference: 6b5bb3ebaf54ecb05819473de94e982f13506316. Next authorized action: bounded acceptance review after owner instruction. GitHub template activation is deferred by owner decision until after acceptance; not a blocker. See [acceptance checklist](../Validation/TEMPLATE-ACCEPTANCE-CHECKLIST.md).
