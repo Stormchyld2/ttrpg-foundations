@@ -1,6 +1,6 @@
 # TTRPG Foundations — AGENTS.md
 
-Version 1.0 — 2026-12-13. Reusable governance baseline distilled from Blackbox Protocol tabletop development. This repository records lessons and templates; it is not authorization to develop a new game, framework or software. Adapt project-specific parameters with owner approval before applying this template elsewhere.
+Version 1.1 — 2026-12-13. Reusable governance baseline distilled from Blackbox Protocol tabletop development. This repository records lessons and templates; it is not authorization to develop a new game, framework or software. Adapt project-specific parameters with owner approval before applying this template elsewhere.
 
 ## 1. Establish the foundation before development
 - Define product, scope, genre, intended play medium, deliverables, exclusions, owner and completion criteria.
@@ -12,7 +12,7 @@ Version 1.0 — 2026-12-13. Reusable governance baseline distilled from Blackbox
 ## 2. Scope, authority and preservation
 - Work only in the authorized repository, branch and assignment. External repositories, historical branches and other project sources require explicit permission. Missing information is a finding, not permission to broaden access.
 - Read-only means no changes, commits, branches or pull requests. Respect access restrictions; never bypass them.
-- Preserve owner-approved canon, mechanics, terminology, values, identifiers, dependencies, audience and approval status. Newer explicit owner decisions supersede older ones; document conflicts rather than silently choosing.
+- Preserve owner-approved canon, mechanics, terminology, values, identifiers, dependencies, audience and approval status. Newer explicit owner decisions supersede older ones; reconcile affected active instructions immediately under section 9. Escalate ambiguous authority conflicts rather than silently choosing.
 - Distinguish Approved, Proposed, provisional and superseded material using the project's defined statuses. Never promote a proposal by implication.
 - Do not invent missing authority, rules, prices or data. Present genuine design decisions together with recommendations and consequences. Implement authorized decisions without repeated approval requests.
 - Preserve source material and completed work. No destructive migration, rollback or reorganization without approval.
@@ -70,6 +70,14 @@ Mechanically complete provisional rules may retain their playtest-required statu
 - Consolidate author decisions and blockers; do not require repeated “go ahead” for already authorized work.
 
 ## 9. Maintain this reusable template
-When a workflow lesson is demonstrated in an actual project and the owner authorizes recording it, update this file with the generalizable rule and its rationale. Distinguish proven practice from proposed improvements. Do not copy project-specific canon, historical branch lists, sensitive data or obsolete exceptions into the generic template. Resolve conflicting guidance explicitly. Future brainstorming and template expansion are permitted only when assigned; this file alone does not authorize starting a new project.
+Maintain this file as a single, coherent set of current instructions, not an accumulating history of directives.
+
+- Record demonstrated effective practices as they are learned during authorized work. Distinguish evidence-backed practices from untested proposals; proposals are not binding instructions without owner approval.
+- Before adding or revising a rule, compare it against all existing instructions for contradictions, overlap, obsolete assumptions and supersession.
+- Integrate the new rule into its appropriate section. Remove superseded wording, merge redundant instructions and revise conflicting provisions in the same change. Preserve unaffected requirements.
+- Resolve conflicts immediately: remove an obsolete rule when authority is clear, or adjust both provisions to preserve their compatible intent. If the resolution requires an owner decision, present the conflict and recommendation immediately; do not activate contradictory instructions pending that decision.
+- Keep historical wording in Git history rather than retaining obsolete directives in the active file. Record the rationale and supporting evidence in the commit message or existing decision record as appropriate.
+- Before committing, verify the revised document is internally consistent, unambiguous and actionable. After committing, verify the actual repository content. Do not create a separate audit process for routine maintenance.
+- Do not copy project-specific canon, historical branch lists, sensitive data or obsolete exceptions into this generic template. Future brainstorming and template expansion are permitted only when assigned; this file alone does not authorize starting a new project.
 
 Guiding principle: Build it right. Build it to last. Finish the game, not the process for building the game.
