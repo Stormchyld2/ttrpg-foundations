@@ -15,11 +15,11 @@ Version 1.2 — 2026-12-13. Reusable governance baseline distilled from Blackbox
 - Preserve owner-approved canon, mechanics, terminology, values, identifiers, dependencies, audience and approval status. Newer explicit owner decisions supersede older ones; reconcile affected active instructions immediately under section 9. Escalate ambiguous authority conflicts rather than silently choosing.
 - Distinguish Approved, Proposed, provisional and superseded material using the project's defined statuses. Never promote a proposal by implication.
 - Do not invent missing authority, rules, prices or data. Present genuine design decisions together with recommendations and consequences. Implement authorized decisions without repeated approval requests.
-- Preserve source material and completed work. No destructive migration, rollback or reorganization without approval.
+- Preserve source material and completed work. No destructive migration, rollback or architecture restructuring without approval. Individual file moves and renames within the approved architecture are permitted as specified in Repository Standards.
 
 ## 3. Tabletop-only scope
 - All projects initialized from this template are paper tabletop games. Printed rules, reference tables, character sheets, pencils and dice must suffice. Software is outside the lifecycle and requires a separate authorized project.
-- Finish the complete tabletop rules and setting baseline before publication manuscripts, Quick Starts, artwork, layout, website expansion or parallel frameworks unless the owner explicitly changes scope.
+- Finish the complete tabletop rules and setting baseline before publication manuscripts, Quick Starts, artwork or layout unless the owner explicitly changes publication scope. Websites, software and parallel frameworks are separate projects, not tabletop lifecycle deliverables.
 - Distinguish canonical game content from publication manuscripts and software implementations. Preserve existing dependent assets without developing them prematurely.
 - Every applicable subsystem needs purpose, prerequisites, inputs, procedure, resolution, outcomes, exceptions, tables, examples, dependencies and setting/era applicability. Use abstract fictional mechanics rather than real-world harmful operational instructions.
 - Maintain player-facing and GM-only audience boundaries at passage level; use explicit paired GM-only markers when appropriate. These are publication labels, not access controls. Protect actual confidential information.
