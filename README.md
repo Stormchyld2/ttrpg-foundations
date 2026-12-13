@@ -1,6 +1,6 @@
 # TTRPG Foundations
 
-Template version: 1.0 candidate (not yet accepted).
+Template version: 1.0 — accepted and closed by owner on 2026-12-13. Verified baseline: 9956584f3edf44a69e1d4964a5da7f4d3d4674f5. [Acceptance evidence](Validation/TEMPLATE-ACCEPTANCE-REPORT.md).
 
 Reusable governance and organization for independently playable paper tabletop RPGs. No game-specific rules or companion software are included.
 
