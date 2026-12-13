@@ -1,12 +1,12 @@
 # TTRPG Foundations — AGENTS.md
 
-Version 1.1 — 2026-12-13. Reusable governance baseline distilled from Blackbox Protocol tabletop development. This repository records lessons and templates; it is not authorization to develop a new game, framework or software. Adapt project-specific parameters with owner approval before applying this template elsewhere.
+Version 1.2 — 2026-12-13. Reusable governance baseline distilled from Blackbox Protocol tabletop development. This repository records lessons and templates; it is not authorization to develop a new game, framework or software. Adapt project-specific parameters with owner approval before applying this template elsewhere.
 
 ## 1. Establish the foundation before development
 - Define product, scope, genre, intended play medium, deliverables, exclusions, owner and completion criteria.
 - Agree the permanent subject-oriented directory structure before creating content. One subject, one authoritative location; cross-reference rather than duplicate. Use stable identifiers and a consistent glossary.
 - Identify authoritative repository, branch, source hierarchy and approval process. Prefer a single main baseline and minimal infrastructure; create branches only when justified and authorized.
-- Establish a single decision record and a single findings register (or clearly designated existing equivalents). Do not proliferate competing registers.
+- Maintain the approved specialist registers and chronological Master Register in Development/. Each record has one authoritative owner; the Master Register links to specialist entries rather than duplicating them. Do not proliferate competing registers.
 - Record phase gates and agent assignments before substantive work. Do not build infrastructure merely to support more infrastructure.
 
 ## 2. Scope, authority and preservation
@@ -17,9 +17,9 @@ Version 1.1 — 2026-12-13. Reusable governance baseline distilled from Blackbox
 - Do not invent missing authority, rules, prices or data. Present genuine design decisions together with recommendations and consequences. Implement authorized decisions without repeated approval requests.
 - Preserve source material and completed work. No destructive migration, rollback or reorganization without approval.
 
-## 3. Tabletop first
-- For paper TTRPG projects, printed rules, reference tables, character sheets, pencils and dice must suffice. No mandatory software, accounts or network services.
-- Finish the complete tabletop rules and setting baseline before publication manuscripts, Quick Starts, artwork, layout, companion software, website expansion or parallel frameworks unless the owner explicitly changes scope.
+## 3. Tabletop-only scope
+- All projects initialized from this template are paper tabletop games. Printed rules, reference tables, character sheets, pencils and dice must suffice. Software is outside the lifecycle and requires a separate authorized project.
+- Finish the complete tabletop rules and setting baseline before publication manuscripts, Quick Starts, artwork, layout, website expansion or parallel frameworks unless the owner explicitly changes scope.
 - Distinguish canonical game content from publication manuscripts and software implementations. Preserve existing dependent assets without developing them prematurely.
 - Every applicable subsystem needs purpose, prerequisites, inputs, procedure, resolution, outcomes, exceptions, tables, examples, dependencies and setting/era applicability. Use abstract fictional mechanics rather than real-world harmful operational instructions.
 - Maintain player-facing and GM-only audience boundaries at passage level; use explicit paired GM-only markers when appropriate. These are publication labels, not access controls. Protect actual confidential information.
@@ -43,16 +43,8 @@ Version 1.1 — 2026-12-13. Reusable governance baseline distilled from Blackbox
 - Keep reports concise and actionable. Do not consume sessions producing repeated plans or oversized audit reports.
 
 ## 6. Phase completion and advancement
-Default five-phase agent completion sequence, adapted to new-build projects:
-1. Canonical foundation and remediation: complete required rules, data, supporting records and source reconciliation where applicable.
-2. Mechanical validation: verify calculations, procedures, progression, edge cases and cross-system dependencies.
-3. Character sheet validation: reconcile every field and required paper record with the rules.
-4. Five-question substantive completeness audit: existence, completeness, consistency, executability and integration.
-5. Final readiness: remediate remaining defects, verify acceptance criteria and obtain owner approval of the canonical tabletop baseline.
-
-Complete each phase substantively before advancing. Formal closure and advancement require explicit owner approval. Continue all authorized work within the phase without unnecessary pauses. Stop at completion or a genuine authority/technical blocker when no independent work remains. Do not carry incomplete required mechanics into later phases.
-
-Mechanically complete provisional rules may retain their playtest-required status. Human playtesting, observed session timings and physical print testing are separate owner-led downstream activities by default, after agent completion and Quick Start preparation; do not treat them as current agent blockers or claim they occurred. Publication and software require separate authorization.
+The authoritative lifecycle is defined in Governance/DEVELOPMENT-LIFECYCLE.md. The former five-step completion sequence is a validation workflow within that lifecycle, not a competing lifecycle. Formal phase closure and advancement require owner approval. Continue authorized work until completion or a genuine blocker; do not carry incomplete required mechanics forward.
+Human playtesting and physical print testing must be distinguished from agent verification. Never claim unperformed tests. Publication requires the approved tabletop validation gate.
 
 ## 7. Verification and definition of done
 - Green CI, successful commits, populated rows and matching counts do not establish substantive completeness.
